@@ -128,3 +128,13 @@ Created by:
 👨‍💻 Nicolas E. Santiago — Founder & Captain, Safeway Guardian
 📍 Saitama, Japan | 2025
 ⚙ Powered by TRINITY AI & ChatGPT
+
+## Index
+
+The contents of this repository, in reading order:
+
+1. `Whitepaper Outline – “AI Guardian for Civilization Resilience”`
+2. `IMPLEMENTATION:`
+3. `SG ETHICAL AI GUARDIAN LICENSE`
+4. `SG WORLD GUARDIAN PROTOCOL v1.0`
+5. `🌍 SG GLOBAL CIVILIZATIONAL RESILIENCE OS`
